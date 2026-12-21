@@ -229,3 +229,83 @@ body {
   background-color: transparent !important;
   box-shadow: none !important;
 }
+
+/* Slowly moving groups of posts (components/AutoMove.jsx) */
+.auto-move {
+  --gap: 24px;
+  overflow: hidden;
+  overflow: clip;
+}
+
+.auto-move-y {
+  --gap: 14px;
+}
+
+.auto-move-track {
+  position: relative;
+}
+
+.auto-move-copy {
+  position: absolute;
+  top: 0;
+  left: calc(100% + var(--gap));
+  width: 100%;
+}
+
+.auto-move-y .auto-move-copy {
+  top: 100%;
+  left: 0;
+  margin-top: -1px;
+  padding-top: var(--gap);
+  border-top: 1px solid #eaeaea;
+}
+
+.auto-move-x .auto-move-track {
+  animation: auto-move-x 60s linear infinite;
+}
+
+.auto-move-y .auto-move-track {
+  animation: auto-move-y 32s linear infinite;
+}
+
+@keyframes auto-move-x {
+  to {
+    transform: translateX(calc(-100% - var(--gap)));
+  }
+}
+
+@keyframes auto-move-y {
+  to {
+    transform: translateY(calc(-100% - var(--gap)));
+  }
+}
+
+.auto-move:hover .auto-move-track,
+.auto-move:active .auto-move-track {
+  animation-play-state: paused;
+}
+
+.auto-move:has(:focus-visible) .auto-move-track {
+  animation: none;
+}
+
+/* On phones side-by-side posts are stacked in one long column: keep them still */
+@media (max-width: 639px) {
+  .auto-move-x .auto-move-track {
+    animation: none;
+  }
+
+  .auto-move-x .auto-move-copy {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .auto-move .auto-move-track {
+    animation: none;
+  }
+
+  .auto-move-copy {
+    display: none;
+  }
+}

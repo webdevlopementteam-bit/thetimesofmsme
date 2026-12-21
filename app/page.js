@@ -6,6 +6,7 @@ import TopTickerStrip from "@/components/TopTickerStrip";
 import SubscribeBox from "@/components/SubscribeBox";
 import RecentPostsSection from "@/components/RecentPostsSection";
 import SafeImage from "@/components/SafeImage";
+import AutoMove from "@/components/AutoMove";
 import SocialIcons from "@/components/SocialIcons";
 
 export const dynamic = "force-dynamic";
@@ -152,7 +153,7 @@ export default async function HomePage() {
                     </p>
                   </div>
 
-                  <div className="divide-y divide-[#eaeaea] flex-1">
+                  <AutoMove axis="y" className="divide-y divide-[#eaeaea]">
                     {freshStories.map((art) => (
                       <article key={art.id} className="py-3.5 first:pt-0">
                         <div className="flex items-center gap-2 mb-1">
@@ -173,7 +174,7 @@ export default async function HomePage() {
                         </Link>
                       </article>
                     ))}
-                  </div>
+                  </AutoMove>
                 </div>
 
                 {/* Column 2 (4/12): Large Featured Center Story */}
@@ -256,7 +257,7 @@ export default async function HomePage() {
                     </h2>
                   </div>
 
-                  <div className="divide-y divide-[#eaeaea]">
+                  <AutoMove axis="y" className="divide-y divide-[#eaeaea]">
                     {popularList.map((art, idx) => (
                       <article key={art.id} className="py-3 first:pt-0">
                         <div className="flex items-center gap-2 mb-1">
@@ -274,7 +275,7 @@ export default async function HomePage() {
                         </Link>
                       </article>
                     ))}
-                  </div>
+                  </AutoMove>
                 </div>
               </div>
             </div>
@@ -395,7 +396,7 @@ export default async function HomePage() {
               </div>
 
               {/* 8-Card 4-Column Grid below Breaking Big Grid */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 pt-4 border-t border-[#dddddd]">
+              <AutoMove axis="x" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" outerClassName="pt-4 border-t border-[#dddddd]">
                 {breakingGrid.map((art) => (
                   <article key={art.id} className="group flex flex-col">
                     <Link
@@ -427,7 +428,7 @@ export default async function HomePage() {
                     </Link>
                   </article>
                 ))}
-              </div>
+              </AutoMove>
             </div>
           </section>
         )}
@@ -452,7 +453,7 @@ export default async function HomePage() {
                   </div>
 
                   {/* Top 3 Featured Politics Cards */}
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                  <AutoMove axis="x" className="grid grid-cols-1 md:grid-cols-3 gap-6" outerClassName="mb-8">
                     {politicsArticles.slice(0, 3).map((art) => (
                       <article key={art.id} className="group flex flex-col">
                         <Link
@@ -483,10 +484,10 @@ export default async function HomePage() {
                         </p>
                       </article>
                     ))}
-                  </div>
+                  </AutoMove>
 
                   {/* Remaining Politics 2-Column Compact List */}
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4 pt-6 border-t border-[#eaeaea]">
+                  <AutoMove axis="x" className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4" outerClassName="pt-6 border-t border-[#eaeaea]">
                     {politicsArticles.slice(3, 9).map((art) => (
                       <article
                         key={art.id}
@@ -514,7 +515,7 @@ export default async function HomePage() {
                         </div>
                       </article>
                     ))}
-                  </div>
+                  </AutoMove>
                 </div>
 
                 {/* Right 3 Cols: Subscribe Sidebar */}
@@ -535,7 +536,7 @@ export default async function HomePage() {
               </h2>
 
               {/* 2 Large Featured Cards */}
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+              <AutoMove axis="x" className="grid grid-cols-1 md:grid-cols-2 gap-6" outerClassName="mb-8">
                 {celebBig.map((art) => (
                   <Link
                     key={art.id}
@@ -562,10 +563,10 @@ export default async function HomePage() {
                     </div>
                   </Link>
                 ))}
-              </div>
+              </AutoMove>
 
               {/* 4 Smaller Cards */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              <AutoMove axis="x" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
                 {celebSmall.map((art) => (
                   <article
                     key={art.id}
@@ -599,7 +600,7 @@ export default async function HomePage() {
                     </div>
                   </article>
                 ))}
-              </div>
+              </AutoMove>
             </div>
           </section>
         )}
@@ -621,7 +622,7 @@ export default async function HomePage() {
               </div>
 
               {/* Top 4 Image Cards */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+              <AutoMove axis="x" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" outerClassName="mb-8">
                 {ftTop.map((art) => (
                   <article key={art.id} className="group flex flex-col">
                     <Link
@@ -653,10 +654,10 @@ export default async function HomePage() {
                     </Link>
                   </article>
                 ))}
-              </div>
+              </AutoMove>
 
               {/* Bottom 8 Compact Cards (4 columns x 2 rows) */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-4 pt-6 border-t border-[#eaeaea]">
+              <AutoMove axis="x" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-4" outerClassName="pt-6 border-t border-[#eaeaea]">
                 {ftBottom.map((art) => (
                   <article
                     key={art.id}
@@ -680,7 +681,7 @@ export default async function HomePage() {
                     </Link>
                   </article>
                 ))}
-              </div>
+              </AutoMove>
             </div>
           </section>
         )}
@@ -725,7 +726,7 @@ export default async function HomePage() {
                 </div>
 
                 {/* Right 7 Columns: 2x2 Grid */}
-                <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6 pt-2">
+                <AutoMove axis="x" className="grid grid-cols-1 sm:grid-cols-2 gap-6" outerClassName="lg:col-span-7 pt-2">
                   {exGrid.map((art) => (
                     <article key={art.id} className="group flex flex-col">
                       <Link
@@ -757,7 +758,7 @@ export default async function HomePage() {
                       </Link>
                     </article>
                   ))}
-                </div>
+                </AutoMove>
               </div>
             </div>
           </section>

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import SubscribeBox from "@/components/SubscribeBox";
 import SafeImage from "@/components/SafeImage";
+import AutoMove from "@/components/AutoMove";
 
 export default function ArticleSidebar({
   popularArticles = [],
@@ -14,7 +15,7 @@ export default function ArticleSidebar({
         <h3 className="font-work text-[18px] font-bold text-black pb-3 mb-4 border-b-2 border-[#ec3535]">
           Popular Stories
         </h3>
-        <div className="divide-y divide-[#eaeaea]">
+        <AutoMove axis="y" className="divide-y divide-[#eaeaea]">
           {popularArticles.slice(0, 5).map((art) => (
             <article key={art.id} className="py-3.5 first:pt-0 last:pb-0 flex gap-3 group">
               <Link
@@ -40,7 +41,7 @@ export default function ArticleSidebar({
               </div>
             </article>
           ))}
-        </div>
+        </AutoMove>
       </div>
 
       <div className="bg-white border border-[#eaeaea] p-6">

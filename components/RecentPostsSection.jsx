@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import SafeImage from "@/components/SafeImage";
+import AutoMove from "@/components/AutoMove";
 
 export default function RecentPostsSection({
   recentArticles = [],
@@ -75,7 +76,7 @@ export default function RecentPostsSection({
             )}
 
             {/* 3x3 Grid */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <AutoMove axis="x" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {visibleGrid.map((art) => (
                 <article
                   key={art.id}
@@ -112,7 +113,7 @@ export default function RecentPostsSection({
                   </div>
                 </article>
               ))}
-            </div>
+            </AutoMove>
 
             {hasMore && (
               <div className="pt-2 text-center">
@@ -163,31 +164,33 @@ export default function RecentPostsSection({
               )}
             </div>
 
-            <div className="bg-white border border-[#eaeaea] border-t-0 p-5 space-y-4">
-              {marketingList.map((art) => (
-                <div
-                  key={art.id}
-                  className="pb-3.5 border-b border-[#eaeaea] last:border-b-0 last:pb-0"
-                >
-                  <div className="flex items-center gap-2 mb-1">
-                    <Link
-                      href={`/category/${art.category}`}
-                      className="font-work text-[11px] font-semibold uppercase text-[#ec3535]"
-                    >
-                      {art.category}
-                    </Link>
-                    <span className="text-[11px] text-[#777777]">
-                      {art.displayDate}
-                    </span>
-                  </div>
-                  <Link
-                    href={`/${art.slug}`}
-                    className="block font-work text-[14px] font-semibold leading-snug text-black hover:text-[#ec3535] transition-colors line-clamp-2"
+            <div className="bg-white border border-[#eaeaea] border-t-0 p-5">
+              <AutoMove axis="y" className="space-y-4">
+                {marketingList.map((art) => (
+                  <div
+                    key={art.id}
+                    className="pb-3.5 border-b border-[#eaeaea] last:border-b-0 last:pb-0"
                   >
-                    {art.title}
-                  </Link>
-                </div>
-              ))}
+                    <div className="flex items-center gap-2 mb-1">
+                      <Link
+                        href={`/category/${art.category}`}
+                        className="font-work text-[11px] font-semibold uppercase text-[#ec3535]"
+                      >
+                        {art.category}
+                      </Link>
+                      <span className="text-[11px] text-[#777777]">
+                        {art.displayDate}
+                      </span>
+                    </div>
+                    <Link
+                      href={`/${art.slug}`}
+                      className="block font-work text-[14px] font-semibold leading-snug text-black hover:text-[#ec3535] transition-colors line-clamp-2"
+                    >
+                      {art.title}
+                    </Link>
+                  </div>
+                ))}
+              </AutoMove>
             </div>
           </aside>
         </div>

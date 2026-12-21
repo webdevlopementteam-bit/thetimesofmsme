@@ -54,7 +54,7 @@
       "name": "Music",
       "slug": "music",
       "description": "Music industry developments, streaming trends, live events, and composer features.",
-      "showInNav": true,
+      "showInNav": false,
       "order": 2,
       "subcategories": []
     },
@@ -63,7 +63,7 @@
       "name": "Celebrity",
       "slug": "celebrity",
       "description": "Celebrity news, box office reports, cultural icons, and lifestyle stories.",
-      "showInNav": true,
+      "showInNav": false,
       "order": 3,
       "subcategories": []
     },
@@ -73,16 +73,16 @@
       "slug": "politics",
       "description": "National policy, diplomatic ties, trade agreements, and governance updates.",
       "showInNav": true,
-      "order": 4,
+      "order": 6,
       "subcategories": []
     },
     {
       "id": "cat-finance",
-      "name": "Finance",
-      "slug": "finance",
+      "name": "Wealth",
+      "slug": "wealth",
       "description": "Indian equities, banking, asset managers, bullion, crypto, and Union Budget coverage.",
       "showInNav": true,
-      "order": 5,
+      "order": 2,
       "subcategories": []
     },
     {
@@ -91,7 +91,7 @@
       "slug": "travel",
       "description": "Global travel guides, destinations, trade fairs, and cultural experiences.",
       "showInNav": true,
-      "order": 6,
+      "order": 7,
       "subcategories": []
     },
     {
@@ -100,7 +100,7 @@
       "slug": "food",
       "description": "Food & beverage expos, FMCG franchises, commodity trends, and culinary culture.",
       "showInNav": true,
-      "order": 7,
+      "order": 8,
       "subcategories": []
     },
     {
@@ -109,7 +109,7 @@
       "slug": "marketing",
       "description": "AI marketing, digital branding, social media playbooks, and enterprise growth.",
       "showInNav": true,
-      "order": 8,
+      "order": 9,
       "subcategories": []
     },
     {
@@ -118,7 +118,7 @@
       "slug": "tech",
       "description": "Gadget reviews, digital portals, consumer hardware, and enterprise technology.",
       "showInNav": true,
-      "order": 9,
+      "order": 5,
       "subcategories": [
         {
           "name": "Artificial intelligence (AI)",
@@ -139,7 +139,7 @@
       "name": "Entertainment",
       "slug": "entertainment",
       "description": "",
-      "showInNav": false,
+      "showInNav": true,
       "order": 10,
       "subcategories": []
     },
@@ -206,6 +206,24 @@
           "slug": "general-news"
         }
       ]
+    },
+    {
+      "id": "cat-industry",
+      "name": "Industry",
+      "slug": "industry",
+      "description": "",
+      "showInNav": true,
+      "order": 3,
+      "subcategories": []
+    },
+    {
+      "id": "cat-msme",
+      "name": "MSME",
+      "slug": "msme",
+      "description": "",
+      "showInNav": true,
+      "order": 4,
+      "subcategories": []
     }
   ],
   "articles": [
@@ -584,7 +602,7 @@
       "subcategory": "",
       "categories": [
         "business",
-        "finance",
+        "wealth",
         "world"
       ],
       "tags": [
@@ -679,10 +697,10 @@
       "wpModified": "2026-02-28T07:32:14",
       "slug": "silver-prices-surge-₹8300-kg-on-february-27-near-₹2-7-lakh-mark-amid-global-uncertainty",
       "title": "Silver Prices Surge ₹8,300/kg on February 27, Near ₹2.7 Lakh Mark Amid Global Uncertainty",
-      "category": "finance",
+      "category": "wealth",
       "subcategory": "",
       "categories": [
-        "finance"
+        "wealth"
       ],
       "tags": [
         "300/kg on February 27",
@@ -857,7 +875,7 @@
       "categories": [
         "business",
         "entrepreneurs-desk",
-        "finance",
+        "wealth",
         "govt-business-news",
         "india",
         "startup-india",
@@ -948,7 +966,7 @@
       "categories": [
         "govt-business-news",
         "business",
-        "finance",
+        "wealth",
         "india"
       ],
       "tags": [
@@ -1099,10 +1117,10 @@
       "wpModified": "2025-12-20T13:13:27",
       "slug": "icici-prudential-amc-overtakes-hdfc-amc-to-become-most-valued-asset-manager",
       "title": "ICICI Prudential AMC Overtakes HDFC AMC to Become Most Valued Asset Manager",
-      "category": "finance",
+      "category": "wealth",
       "subcategory": "",
       "categories": [
-        "finance"
+        "wealth"
       ],
       "tags": [
         "ICICI Prudential AMC Overtakes HDFC AMC to Become Most Valued Asset Manager"
@@ -1867,7 +1885,7 @@
       "subcategory": "",
       "categories": [
         "business",
-        "finance"
+        "wealth"
       ],
       "tags": [
         "SUMMARY OF UNION BUDGET 2025-26",
@@ -1925,7 +1943,7 @@
       "subcategory": "",
       "categories": [
         "business",
-        "finance"
+        "wealth"
       ],
       "tags": [],
       "author": "Editorial Desk",
@@ -1953,7 +1971,7 @@
       "subcategory": "",
       "categories": [
         "business",
-        "finance"
+        "wealth"
       ],
       "tags": [],
       "author": "Editorial Desk",
@@ -1981,7 +1999,7 @@
       "subcategory": "",
       "categories": [
         "business",
-        "finance"
+        "wealth"
       ],
       "tags": [],
       "author": "Editorial Desk",
