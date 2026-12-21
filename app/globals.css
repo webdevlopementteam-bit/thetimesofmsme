@@ -1,0 +1,231 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --td-theme-color: #ec3535;
+  --td-theme-hover: #f43f3f;
+  --font-open-sans: "Open Sans", system-ui, -apple-system, sans-serif;
+  --font-work-sans: "Work Sans", system-ui, -apple-system, sans-serif;
+  --font-pt-serif: "PT Serif", Georgia, serif;
+  --font-roboto: "Roboto", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ffffff;
+  color: #111111;
+  font-family: var(--font-open-sans), "Open Sans", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-work {
+  font-family: var(--font-work-sans), "Work Sans", sans-serif;
+}
+
+.font-serif-editorial {
+  font-family: var(--font-pt-serif), "PT Serif", serif;
+}
+
+.font-roboto {
+  font-family: var(--font-roboto), "Roboto", sans-serif;
+}
+
+/* Editorial ribbon badge used on Breaking, Exclusive content, Marketing */
+.ttm-ribbon {
+  background-color: #ec3535;
+  color: #ffffff;
+  font-family: var(--font-pt-serif), "PT Serif", serif;
+  font-style: italic;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: 0.5px;
+  padding: 8px 16px 10px 14px;
+  display: inline-block;
+  position: relative;
+  z-index: 10;
+}
+
+/* Section ruled title matching Newspaper td_block_template_13 */
+.ttm-ruled-title {
+  position: relative;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.ttm-ruled-title::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-color: #e2e2e2;
+  z-index: 0;
+}
+
+.ttm-ruled-title > span {
+  position: relative;
+  z-index: 1;
+  padding: 0 22px;
+  font-family: var(--font-work-sans), "Work Sans", sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 1;
+  letter-spacing: -1px;
+  color: #000000;
+}
+
+/* Article body typography */
+.editorial-prose p {
+  margin-bottom: 1.25rem;
+  font-size: 16.5px;
+  line-height: 1.78;
+  color: #222222;
+}
+
+.editorial-prose h2,
+.editorial-prose h3 {
+  font-family: var(--font-work-sans), "Work Sans", sans-serif;
+  font-weight: 700;
+  color: #000000;
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+  line-height: 1.3;
+}
+
+.editorial-prose h2 {
+  font-size: 1.5rem;
+}
+
+.editorial-prose h3 {
+  font-size: 1.25rem;
+}
+
+.editorial-prose ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 1.35rem;
+}
+
+.editorial-prose ol {
+  list-style-type: decimal;
+  padding-left: 1.5rem;
+  margin-bottom: 1.35rem;
+}
+
+.editorial-prose li {
+  margin-bottom: 0.5rem;
+  font-size: 16px;
+  line-height: 1.65;
+  color: #222222;
+}
+
+.editorial-prose blockquote {
+  border-left: 4px solid #ec3535;
+  padding: 0.75rem 1.25rem;
+  margin: 1.5rem 0;
+  background-color: #f7f7f7;
+  font-family: var(--font-pt-serif), "PT Serif", serif;
+  font-style: italic;
+  font-size: 1.1rem;
+  color: #111111;
+}
+
+.editorial-prose a {
+  color: #ec3535;
+  text-decoration: underline;
+}
+
+.editorial-prose h1,
+.editorial-prose h4,
+.editorial-prose h5,
+.editorial-prose h6 {
+  font-family: var(--font-work-sans), "Work Sans", sans-serif;
+  font-weight: 700;
+  color: #000000;
+  margin: 1.5rem 0 0.75rem;
+  line-height: 1.3;
+}
+
+.editorial-prose h1 {
+  font-size: 1.75rem;
+}
+
+.editorial-prose p,
+.editorial-prose li,
+.editorial-prose a {
+  overflow-wrap: anywhere;
+}
+
+.editorial-prose hr {
+  margin: 1.75rem 0;
+}
+
+.editorial-prose table {
+  width: 100%;
+  margin-bottom: 1.35rem;
+  border-collapse: collapse;
+}
+
+.editorial-prose td,
+.editorial-prose th {
+  border: 1px solid #eaeaea;
+  padding: 0.5rem 0.75rem;
+}
+
+/* Images, captions and galleries of articles imported from WordPress */
+.editorial-prose .aligncenter {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.editorial-prose .wp-caption {
+  max-width: 100%;
+  margin-bottom: 1.35rem;
+}
+
+.editorial-prose .wp-caption-text {
+  margin-top: 0.4rem;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #666666;
+}
+
+.editorial-prose .gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.35rem;
+}
+
+.editorial-prose .gallery img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+/* Hide default Google Translate top banner & layout shift */
+.goog-te-banner-frame.skiptranslate,
+iframe.goog-te-banner-frame,
+body > .skiptranslate {
+  display: none !important;
+}
+
+body {
+  top: 0px !important;
+}
+
+.goog-tooltip,
+.goog-tooltip:hover {
+  display: none !important;
+}
+
+.goog-text-highlight {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}

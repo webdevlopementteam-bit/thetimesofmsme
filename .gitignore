@@ -1,0 +1,7 @@
+node_modules
+.next
+.env*
+data/users.json
+data/backups
+exports
+content-export-*.tar.gz
